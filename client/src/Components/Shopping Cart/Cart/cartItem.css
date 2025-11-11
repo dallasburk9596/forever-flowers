@@ -1,0 +1,23 @@
+.cartItem {
+    margin-top: 100px;
+    margin-bottom: 50px;
+    margin-left: 450px;
+    margin-right: 450px;
+   
+    padding-top: 80px;
+    padding-bottom: 100px;
+    background-image: url("../../../assets/Images/AddOns/sparkles.jpg");
+    /* text-align: center; */
+    border:3mm ridge black;
+    
+}
+
+.proCard {
+    text-align: center;
+}
+
+.products{
+    display:flex;
+    flex-flow:row wrap;
+    justify-content:center;
+}

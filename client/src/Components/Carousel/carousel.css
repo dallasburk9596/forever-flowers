@@ -1,0 +1,13 @@
+.carousel {
+    float:left;
+    margin-top: 75px;
+    margin-left: 145px;
+    margin-bottom: 50px;
+    max-width: 750px;
+    
+}
+
+
+.carou-item {
+    border: 2mm black ridge;
+}

@@ -1,0 +1,47 @@
+.body{
+    align-items: center;
+    
+}
+.img {
+    align-items: center;
+    text-align: center;
+}
+
+.cart, .checkout{
+    align-items: center;
+}
+
+.cartItem {
+    text-align: center;
+    
+    
+}
+.cartTitle {
+    text-align: center;
+    font-size: 100px;
+    color: black;
+    font-weight: bolder;
+    text-shadow: 2px 2px 4px white;
+    /* background-color: pink; */
+    /* border: 2mm ridge white; */
+}
+
+.products {
+    display:flex;
+    flex-flow:row wrap;
+    justify-content:center;
+}
+
+.subTotal {
+    background-color: black;
+    margin-left: 350px;
+    margin-right: 350px;
+    align-items: center;
+    border: 2mm ridge white;
+}
+
+.buttonSec{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}

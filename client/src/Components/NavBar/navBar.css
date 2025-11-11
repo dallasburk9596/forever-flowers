@@ -1,0 +1,41 @@
+
+
+.Navbar {
+  position:fixed;
+  left: 0;
+  background-color: pink;
+  top: 0;
+  width: 100%;
+  color: black;
+  height: 15mm;
+
+  padding-left: 10px;
+  border-top: solid rgb(255, 255, 255);
+  border-bottom: solid white;
+
+}
+
+#NavBar{
+  color: rgb(255, 255, 255);
+ /* border-right: solid rgb(255, 255, 255); */
+ padding-right:60px;
+ /* padding-left: 130px; */
+ text-shadow: 2px 2px 4px black;
+}
+.cart{
+  float: right;
+  font-size: 20px;
+  position:fixed;
+  right: 0;
+  top: 5;
+  color: white;
+  text-shadow: 2px 2px 4px black;
+  background-color: pink;
+  /* border-right: solid rgb(255, 255, 255); */
+  /* border-left: solid rgb(255, 255, 255); */
+  /* padding-left: 100px;
+  padding-right: 100px; */
+  /* width: 2%; */
+ 
+}
+

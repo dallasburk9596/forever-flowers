@@ -1,0 +1,27 @@
+{
+  "name": "bfr_capstone",
+  "version": "1.0.0",
+  "description": "Forever Flowers",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server.js",
+    "client": "cd client && npm run dev",
+    "server": "cd server && nodemon server.js",
+    "start": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^6.7.2",
+    "@fortawesome/react-fontawesome": "^0.2.2",
+    "axios": "^1.9.0",
+    "body-parser": "^2.2.0",
+    "formik": "^2.4.6",
+    "nodemon": "^3.1.10",
+    "yup": "^1.6.1"
+  }
+}
